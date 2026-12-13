@@ -1,0 +1,12 @@
+REAL 2-WAN MODEL TRAINING REPORT
+data: /home/admin1/Downloads/MultiWAN_RealWAN/data/telemetry_real.csv
+runs train/val/test = 18/6/6 (chronological)
+
+                           model  val_pr_auc  threshold  test_precision  test_recall  test_f1  test_pr_auc
+              LogisticRegression       0.713      0.497           0.327        0.593    0.421        0.317
+                    RandomForest       0.718      0.530           0.286        0.444    0.348        0.299
+ThresholdRule (lat>1.5x or loss)         NaN        NaN           0.212        0.630    0.318          NaN
+
+Selected model: RandomForest (best validation PR-AUC), threshold=0.53
+Test lead time (outage runs where an alert came before the outage): 2/3 runs, median 8.7s
+Model saved: /home/admin1/Downloads/MultiWAN_RealWAN/model/live_wan_model_real.joblib

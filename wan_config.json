@@ -1,0 +1,14 @@
+{
+  "primary": {
+    "iface": "wlx502b73b9001c",
+    "gateway": "192.168.1.1",
+    "label": "Fiber"
+  },
+  "backup": {
+    "iface": "wlp0s20f3",
+    "gateway": "192.168.110.1",
+    "label": "Zain 5G"
+  },
+  "ping_target": "8.8.8.8",
+  "http_target": "http://1.1.1.1/cdn-cgi/trace"
+}

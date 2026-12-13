@@ -1,0 +1,15 @@
+REAL 2-WAN EXPERIMENT: reactive vs ML-proactive (same seeds)
+
+ reactive: mean failed requests 4.00, mean downtime 4.00s (outage runs: 4.80s), availability 0.9301
+proactive: mean failed requests 3.08, mean downtime 3.08s (outage runs: 3.50s), availability 0.9486
+proactive switches before outage: 10/10 outage runs, median lead 7.2s
+false proactive switches: 2/12 runs
+
+Per scenario (mean failed user requests = seconds of user downtime):
+mode              reactive  proactive
+scenario                             
+gradual_outage        4.62        4.0
+sudden_outage         5.50        1.5
+temp_degradation      0.00        1.0
+Wilcoxon paired test, all runs (n=12): p = 0.258
+Wilcoxon paired test, gradual_outage runs (n=8): p = 0.406

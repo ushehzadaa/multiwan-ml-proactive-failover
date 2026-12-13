@@ -1,0 +1,16 @@
+{
+  "selected": {
+    "model": "RandomForest",
+    "val_pr_auc": 0.718,
+    "threshold": 0.53,
+    "test_precision": 0.286,
+    "test_recall": 0.444,
+    "test_f1": 0.348,
+    "test_pr_auc": 0.299
+  },
+  "lead_times": [
+    5.3,
+    null,
+    12.1
+  ]
+}
