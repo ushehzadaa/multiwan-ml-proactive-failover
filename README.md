@@ -10,7 +10,7 @@ MSc Cloud & Network Security project (COM7303). A live dual-WAN gateway on Ubunt
 
 - ML switched before the outage in 25/25 gradual outages (median lead 9 s).
 - Replication after hardware fixes: 0.4 vs 2.6 failed requests per outage.
-- Retraining with clean healthy data reduced false alarms on a 24 h holdout from 139 to 10.
+- Retraining with clean healthy data reduced false alarms on an offline 24 h holdout from 139 to 10 (live gain smaller; see the dissertation).
 
 ## How it works
 1. Telemetry every second: ping through each WAN interface + one HTTP user request.
